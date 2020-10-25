@@ -1,6 +1,6 @@
 # Smart Alarm
 This is a project to add additional ‘smart’ functionality into a thirty year old (1993) but fully functioning (and reliable) alarm system.
-![](https://github.com/blaniosh/alarm/blob/main/IMG_20201022_154346.jpg)
+![](https://github.com/blaniosh/alarm/blob/main/intro.jpg)
 ## Existing alarm system
 Gardiner Gardtec 800 series alarm, powered by 240v stepped down to 12v DC. With LED and LCD extension display/key pads.
 
