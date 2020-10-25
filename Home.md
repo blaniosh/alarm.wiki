@@ -44,6 +44,7 @@ The ESP-32 is mounted on veroboard and placed in small, clear rectangular box. I
 5) GPIO19 (alarm state – set or unset) 
 6) GPIO23 (set/unset the alarm) 
 7) GPIO18 (bell triggered)
+![Hardwire](https://github.com/blaniosh/alarm/blob/main/alarm%20breadboard.jpg?raw=true)
 
 ## Issues/comments
 _Location of interface_ - It was decided to keep the interface separate from the ESP-32 in order to keep the 12v alarm panel wiring discreet from the 3.3/5v wiring of the ESP-32.
