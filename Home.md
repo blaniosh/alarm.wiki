@@ -21,9 +21,19 @@ Interface – Veroboard with MP2307 12v to 5v DC/DC converter, 2NAAAAA npn trans
 The interface is fitted inside a small plastic wallet and placed inside the alarm case along with the wireless remote receiver. 
 The ESP-32 is mounted on veroboard and placed in small, clear rectangular box. It has been stuck to the alarm panel with double sided tape. 
 ## Alarm Panel Connections (5)
-1) 12v 2) 0V; 3) Key switch in biased mode (12v when closed for a minimum of 1 second will set/unset the alarm) 4) SW latch (0v if alarm unset, 12v if set) 5) Bell (0v if triggered, 12v if not)
-ESP-32 Connections (7)
-1) 3.3v 2) VIN (5v) 3) 0v 4) GPIO22 (wireless remote) 5) GPIO19 (alarm state – set or unset) 6) GPIO23 (set/unset the alarm) 7) GPIO18 (bell triggered)
+1) 12v 
+2) 0V; 
+3) Key switch in biased mode (12v when closed for a minimum of 1 second will set/unset the alarm) 
+4) SW latch (0v if alarm unset, 12v if set) 
+5) Bell (0v if triggered, 12v if not)
+## ESP-32 Connections (7)
+1) 3.3v 
+2) VIN (5v) 
+3) 0v 
+4) GPIO22 (wireless remote) 
+5) GPIO19 (alarm state – set or unset) 
+6) GPIO23 (set/unset the alarm) 
+7) GPIO18 (bell triggered)
 ## Issues/comments
 Location of interface - It was decided to keep the interface separate from the ESP-32 in order to keep the 12v alarm panel wiring discreet from the 3.3/5v wiring of the ESP-32.
 Wireless remote random operation - The wireless remote control receiver suffered from random triggers (probably from stray RF) resulting in the alarm being set/unset by itself. In order to resolve this, the output from the remote relay was fed into GPIO22 of the ESP-32 and a time condition set (currently 4 seconds but adjustable) before the state was changed. A better solution would be to use a different remote relay which doesn’t suffer from random triggers and could be connected directly (it outputs 12v) to the key switch.
