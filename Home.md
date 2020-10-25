@@ -57,6 +57,9 @@ _Wireless remote random operation_ - The wireless remote control receiver suffer
 _Wifi receiver of the ESP-32_ – A powerline adapter and unused router have been used to provide wireless access to the garage. The following site suggests ways to improve the Wifi reception of the ESP module - https://www.hackster.io/rayburne/esp32-development-board-official-vs-clone-7f4ff7
 
 _Elegant OTA_  - This is a beautifully crafted and simple way to update ESP-32 firmware without having to disconnect the module and connect to USB. I did have problems updating scripts when the Wi-Fi connection was less than optimal.
+
+## [The Code](https://github.com/blaniosh/alarm/blob/main/Alarm_101)
+
 ## Acknowledgements
 Rui Santos https://randomnerdtutorials.com/esp32-esp8266-input-data-html-form the HTML input data
 
