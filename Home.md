@@ -2,24 +2,34 @@
 This is a project to add additional ‘smart’ functionality into a thirty year old (1993) but fully functioning (and reliable) alarm system.
 ## Existing alarm system
 Gardiner Gardtec 800 series alarm, powered by 240v stepped down to 12v DC. With LED and LCD extension display/key pads.
+
 4 wire detectors and 8 zones - with Texecom dual technology PIRS, a magnetic switch and a shock detector. Bell/Strobe unit and extension speakers.
 ## “Smart” functionality added
 Set and Unset of alarm using a remote control or via a keycode entered into a local (for security reasons) webpage. The webpage is accessible when outside the LAN by using a VPN server running on a Raspberry Pi. The webpage is redirected from a local domain (alarm.domain.com).
+
 Live status of system (unset, set or alarm triggered) via the internal LED, a webpage and an email notification.
+
 Remote updateable of firmware using Elegant OTA.
 ## Operation
 Wireless key remote pressed for 4 or more seconds > Alarm set if previously unset or unset if previously set.
+
 Correct passcode entered into web form > Alarm set if previously unset or unset if previously set, Web page updates after countdown period (exit time of 36 seconds or 7 seconds on entry).
+
 Alarm unset > After countdown period, webpage displays green box and button shows “SET”, Email sent stating Alarm has been unset
+
 Alarm set > After countdown period, webpage displays blue box and button shows “UNSET”, Email sent stating Alarm has been set, LED is ON
+
 Alarm triggered > Webpage displays, ** ALARM TRIGGERED **, red box and button shows “RESET”, Email sent stating Alarm has been triggered, LED FLASHES
 ## Module
 ESP-32S Development board utilising Wifi, three inputs, two outputs, internal LED, email server and over the air (OTA) firmware update. 
+
 Software written in Arduino IO (C++) and based on existing templates – See acknowledgements. Software was based on published projects and modified to suit.  It was tested using components on a breadboard.
 ## Hardware 
 Interface – Veroboard with MP2307 12v to 5v DC/DC converter, 2NAAAAA npn transistor, six resistors (6.7K (2), 10K (2), 1K and 330 Ohm, 817 Optocouplers (3); 433mhz relay module receiver, two remotes and a 10K resistor.
+
 The interface is fitted inside a small plastic wallet and placed inside the alarm case along with the wireless remote receiver. 
-The ESP-32 is mounted on veroboard and placed in small, clear rectangular box. It has been stuck to the alarm panel with double sided tape. 
+
+The ESP-32 is mounted on veroboard and placed in small, clear rectangular box. It has been mounted adjacent to the alarm panel. 
 ## Alarm Panel Connections (5)
 1) 12v 
 2) 0V; 
