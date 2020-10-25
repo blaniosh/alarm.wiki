@@ -15,14 +15,14 @@ Remote updateable of firmware using Elegant OTA.
 Wireless key remote pressed for 4 or more seconds > Alarm set if previously unset or unset if previously set.
 
 Correct passcode entered into web form > Alarm set if previously unset or unset if previously set, Web page updates after countdown period (exit time of 36 seconds or 7 seconds on entry).
-![](https://github.com/blaniosh/alarm/blob/main/Screenshot_20201020-103727.jpg)
 
 Alarm unset > After countdown period, webpage displays green box and button shows “SET”, Email sent stating Alarm has been unset
-![](https://github.com/blaniosh/alarm/blob/main/Screenshot_20201007-165622.jpg)
+
 Alarm set > After countdown period, webpage displays blue box and button shows “UNSET”, Email sent stating Alarm has been set, LED is ON
-![](https://github.com/blaniosh/alarm/blob/main/Screenshot_20201020-103655.jpg)
+
 Alarm triggered > Webpage displays, ** ALARM TRIGGERED **, red box and button shows “RESET”, Email sent stating Alarm has been triggered, LED FLASHES
-![](https://github.com/blaniosh/alarm/blob/main/Screenshot_20201020-110221.jpg)
+![Webpage status](https://github.com/blaniosh/alarm/blob/main/status.jpg)
+
 ## Module
 ESP-32S Development board utilising Wifi, three inputs, two outputs, internal LED, email server and over the air (OTA) firmware update. 
 
