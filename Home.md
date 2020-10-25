@@ -44,9 +44,14 @@ _Wifi receiver of the ESP-32_ – A powerline adapter and unused router have bee
 _Elegant OTA_  - This is a beautifully crafted and simple way to update ESP-32 firmware without having to disconnect the module and connect to USB. I did have problems updating scripts when the Wi-Fi connection was less than optimal.
 ## Acknowledgements
 Rui Santos https://randomnerdtutorials.com/esp32-esp8266-input-data-html-form the HTML input data
+
 Ayush Sharma  https://github.com/ayushsharma82/AsyncElegantOTA for the slick and streamlined Async Elegant OTA updater
+
 Surviving with Android https://www.survivingwithandroid.com/send-email-using-esp32-smtp-server  for the send mail with SMTP email server
+
 ESP32-Mail-Client https://github.com/mobizt/ESP32-Mail-Client 
+
 ESPAsyncWebServer https://github.com/me-no-dev/ESPAsyncWebServer 
+
 AsyncTCP https://github.com/me-no-dev/AsyncTCP       
 
