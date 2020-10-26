@@ -54,7 +54,7 @@ _Location of interface_ - It was decided to keep the interface separate from the
 
 _Wireless remote random operation_ - The wireless remote control receiver suffered from random triggers (probably from stray RF) resulting in the alarm being set/unset by itself. In order to resolve this, the output from the remote relay was fed into GPIO22 of the ESP-32 and a time condition set (currently 4 seconds but adjustable) before the state was changed. A better solution would be to use a different remote relay which doesn’t suffer from random triggers and could be connected directly (it outputs 12v) to the key switch.
 
-_Wifi receiver of the ESP-32_ – A powerline adapter and unused router have been used to provide wireless access to the garage. The following site suggests ways to improve the Wifi reception of the ESP module - https://www.hackster.io/rayburne/esp32-development-board-official-vs-clone-7f4ff7
+_Wifi receiver of the ESP-32_ – A powerline adapter and unused router have been used to provide wireless access to the garage. The following site suggests ways to improve the Wifi reception of the ESP module - https://www.hackster.io/rayburne/esp32-development-board-official-vs-clone-7f4ff7. I also tested a board with the same layout but from a different source. It looked virtually identical (apart from being labelled with a DOIT logo and www.boltom) but was far more sensitive and displayed SSID's the other board did not pick up.   
 
 _Elegant OTA_  - This is a beautifully crafted and simple way to update ESP-32 firmware without having to disconnect the module and connect to USB. I did have problems updating scripts when the Wi-Fi connection was less than optimal.
 
