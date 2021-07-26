@@ -50,6 +50,9 @@ The ESP-32 is mounted on veroboard and placed in small, clear rectangular box. I
 ![Hardwire](https://github.com/blaniosh/alarm/blob/main/alarm%20breadboard.jpg?raw=true)
 
 ## Issues/comments
+
+_TIPS_ - To ensure smooth operation of the email function, I keep the libraries up to date by running the Library Manager in Arduino every 3 or 4 months and reflashing the code. A very easy process using ElegantOTA. In 12 months of operation, I have needed to reset the module once using the reset button. 
+
 _Location of interface_ - It was decided to keep the interface separate from the ESP-32 in order to keep the 12v alarm panel wiring discreet from the 3.3/5v wiring of the ESP-32.
 
 _Wireless remote random operation_ - The wireless remote control receiver suffered from random triggers (probably from stray RF) resulting in the alarm being set/unset by itself. In order to resolve this, the output from the remote relay was fed into GPIO22 of the ESP-32 and a time condition set (currently 4 seconds but adjustable) before the state was changed. A better solution would be to use a different remote relay which doesn’t suffer from random triggers and could be connected directly (it outputs 12v) to the key switch.
